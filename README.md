@@ -36,7 +36,7 @@ The current extension uses Chinese button labels. This README is in English.
 5. The extension returns to the original passage and briefly highlights it.
 6. Click **Back to answer** in the floating bar to return to the follow-up answer.
 
-The extension adds a separate navigation button beside the question. Depending on the ChatGPT interface, the selected quote may also have its own native behavior.
+You can also click the quoted text in the follow-up turn when ChatGPT displays the saved quote or a matching preview ending in an ellipsis. The separate navigation button works when the quote is hidden or displayed differently. If the exact passage cannot be identified, the panel tells you whether it found the original message.
 
 ## Local Storage and Privacy
 
@@ -59,7 +59,7 @@ Uninstalling the extension removes its local extension storage.
 - Only quotes made while the extension is active are recorded; it does not reconstruct earlier references.
 - The current version records one quoted passage per question.
 - Selecting text, copying it, and including it in a new question may also create a navigation button.
-- If the original message has not been loaded, scroll upward to load earlier messages and try again.
+- The extension searches upward a limited distance for unloaded messages. If it cannot find the original, scroll upward to load more history and try again.
 - Deleted or edited messages may prevent exact navigation or highlighting.
 - Changes to ChatGPT's page structure or quote interface may require extension updates.
 - This is an early version. It has worked in the author's browser, but has not been tested across all browser versions or ChatGPT interface variants.
